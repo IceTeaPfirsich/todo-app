@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meine To-dos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Meine To-dos</h1>
+    <form id="todo-form">
+      <input id="todo-input" type="text" placeholder="Was steht an?" autocomplete="off" required />
+      <button type="submit">Hinzufügen</button>
+    </form>
+    <ul id="todo-list"></ul>
+    <footer>
+      <span id="counter">0 offen</span>
+      <button id="clear-done" class="link">Erledigte löschen</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
